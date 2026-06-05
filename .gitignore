@@ -1,0 +1,17 @@
+# 环境变量（含API Key，绝对不提交）
+.env
+
+# 生成的图片和状态文件
+output/
+
+# 日志
+logs/
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 虚拟环境
+venv/
+.venv/
